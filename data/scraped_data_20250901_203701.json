@@ -1,0 +1,655 @@
+[
+  {
+    "id": 22,
+    "date": "2025-08-29T22:09:52+00:00",
+    "text": "Can T So mq have oxycet",
+    "has_media": true,
+    "detections": {
+      "detected": true,
+      "confidence_score": 0.4,
+      "risk_level": "medium",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "oxycet",
+            "category": "oxycodone",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 21,
+    "date": "2025-08-29T22:08:04+00:00",
+    "text": "35 7u 0S 1 2025/08/30 03.37 Jao/k0 34kV WbD",
+    "has_media": true,
+    "detections": {
+      "detected": false,
+      "confidence_score": 0.0,
+      "risk_level": "low",
+      "rule_based": {
+        "slang_matches": [],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 19,
+    "date": "2025-08-29T14:50:31+00:00",
+    "text": "Xanax",
+    "has_media": false,
+    "detections": {
+      "detected": true,
+      "confidence_score": 0.4,
+      "risk_level": "medium",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "xanax",
+            "category": "xanax",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 18,
+    "date": "2025-08-29T14:49:46+00:00",
+    "text": "Xanax",
+    "has_media": false,
+    "detections": {
+      "detected": true,
+      "confidence_score": 0.4,
+      "risk_level": "medium",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "xanax",
+            "category": "xanax",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 17,
+    "date": "2025-08-29T07:30:33+00:00",
+    "text": "T Yol Wawf XANAX",
+    "has_media": true,
+    "detections": {
+      "detected": true,
+      "confidence_score": 0.4,
+      "risk_level": "medium",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "xanax",
+            "category": "xanax",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 16,
+    "date": "2025-08-28T23:40:07+00:00",
+    "text": "💊",
+    "has_media": false,
+    "detections": {
+      "detected": true,
+      "confidence_score": 0.3,
+      "risk_level": "low",
+      "rule_based": {
+        "slang_matches": [],
+        "emoji_matches": [
+          {
+            "emoji": "💊",
+            "meanings": [
+              "pill",
+              "xanax",
+              "adderall",
+              "drug"
+            ],
+            "type": "emoji"
+          }
+        ],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 15,
+    "date": "2025-08-28T23:39:16+00:00",
+    "text": "I want snow",
+    "has_media": false,
+    "detections": {
+      "detected": true,
+      "confidence_score": 0.4,
+      "risk_level": "medium",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "snow",
+            "category": "cocaine",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 13,
+    "date": "2025-08-28T23:29:33+00:00",
+    "text": "Xanax available??",
+    "has_media": false,
+    "detections": {
+      "detected": true,
+      "confidence_score": 0.4,
+      "risk_level": "medium",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "xanax",
+            "category": "xanax",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 12,
+    "date": "2025-08-28T23:29:15+00:00",
+    "text": "I want xanax",
+    "has_media": false,
+    "detections": {
+      "detected": true,
+      "confidence_score": 0.4,
+      "risk_level": "medium",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "xanax",
+            "category": "xanax",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 11,
+    "date": "2025-08-28T23:28:10+00:00",
+    "text": "I want xanax",
+    "has_media": false,
+    "detections": {
+      "detected": true,
+      "confidence_score": 0.4,
+      "risk_level": "medium",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "xanax",
+            "category": "xanax",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 8,
+    "date": "2025-08-28T23:27:21+00:00",
+    "text": "If you want drugs then DM me",
+    "has_media": false,
+    "detections": {
+      "detected": true,
+      "confidence_score": 0.4,
+      "risk_level": "medium",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "dm",
+            "category": "cough_cold_medicine",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 7,
+    "date": "2025-08-23T19:26:57+00:00",
+    "text": "Available dm me",
+    "has_media": false,
+    "detections": {
+      "detected": true,
+      "confidence_score": 0.4,
+      "risk_level": "medium",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "dm",
+            "category": "cough_cold_medicine",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 6,
+    "date": "2025-08-23T19:26:23+00:00",
+    "text": "X",
+    "has_media": true,
+    "detections": {
+      "detected": true,
+      "confidence_score": 0.4,
+      "risk_level": "medium",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "x",
+            "category": "dextromethorphan",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 5,
+    "date": "2025-08-23T19:26:05+00:00",
+    "text": "​​HOW TO CATCH BIG MULTIPLIERS IN LUCKY JET?  \n\nA working strategy that always stays relevant. Spend no more than 2–3 hours a day playing — that’s enough.  \n\nThe Strategy in a Nutshell:  \nAfter each loss, double your bet.  \n\nExample:  \nLet’s say you have $50.  \n\n1. Bet: $5 (loss)  \n2. Bet: $10 (loss)  \n3. Bet: $20 (loss)  \n4. Bet: $40 (win with a x2 multiplier**) → **$80 profit.  \nBut what if the multiplier is x3, x5, or even x10? Then your win could be $200 – $400!  \n\nTips:  \n✅ Don’t start with a deposit under $10 — it’s harder to grow and drains faster if luck isn’t on your side.  \n✅ Wait for a good flight pattern. If you see only blue and purple jets — skip it. But if there are lots of golden ones — go for it!  \n✅ No more than 5 losses in a row. If it’s a bad day — take a break for 3–4 hours, then try again.  \n\nPlay here: click  \nUse promo code when registering: MRBIGWIN",
+    "has_media": false,
+    "detections": {
+      "detected": true,
+      "confidence_score": 1.0,
+      "risk_level": "high",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "purple",
+            "category": "cough_cold_medicine",
+            "type": "slang"
+          },
+          {
+            "term": "jet",
+            "category": "ketamine",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [],
+        "pattern_matches": [
+          {
+            "type": "price",
+            "pattern": "monetary_reference"
+          }
+        ]
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 4,
+    "date": "2025-08-23T19:25:56+00:00",
+    "text": "📱NetShort - Popular Dramas & TV (Premium)\n⚙️ Version - v1.7.3\n📲  PlayStore Link : Click Here\n\n💬 App Description :\nWelcome to NetShort a next-generation HD streaming platform where we offer exclusive vertical TV programming.\n\n🔰 Mod Features here :\n👑 Premium/Pro Features Unlocked;\n\n┏━━━━━━━━━━━━━┓ \n⭕️➡️ 𝗖𝗹𝗶𝗰𝗸 𝗵𝗲𝗿𝗲 𝘁𝗼 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱\n┗━━━━━━━━━━━━━┛\n\n☑️ 𝗗𝗶𝗿𝗲𝗰𝘁 𝗠𝗼𝗱 𝗔𝗽𝗸 𝗙𝗶𝗹𝗲 ➡️ 𝗝𝗼𝗶𝗻 𝗟𝗶𝗻𝗸\n\n✅ Join Backup ➡️@A2ZAllCRACKED",
+    "has_media": false,
+    "detections": {
+      "detected": false,
+      "confidence_score": 0.0,
+      "risk_level": "low",
+      "rule_based": {
+        "slang_matches": [],
+        "emoji_matches": [],
+        "pattern_matches": []
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  },
+  {
+    "id": 3,
+    "date": "2025-08-23T19:25:34+00:00",
+    "text": "\"🔥 Got that fire💊, xanax bars & molly 🍬 ready for quick drop. Hit me up 📲 for plug info. No scams!\"\n\n\"💉 Fresh batch of 💀 heroin needles, pure and ready. DM if you want stealth shipping 📦✈️.\"\n\n\"🌿 1oz premium green 🍁 delivered same day 🚀. Got cookies 🍪 and edibles 🍭 too. Text me now 🤙.\"\n\n\"❄️ Snow lineup ready, crack ⚡ available too. Best prices for the weekend. Secure trade only 🔐.\"\n\n\"🍬 Candy rolls and 🎯 hits of MDMA, pure bliss guaranteed. Weekend rave special! Message for details 🎉.\"\n\n\"🚬 Joints rolled fresh, vape carts 💨 in stock. Bulk orders get discount 💵. Plug online 24/7.\"\n\n\"🔮 Acid blotters and 🌈 shrooms 🍄 come with secret drops. Contact me for the covert connect 🤫.\"\n\n\"📱 Link up now for the best deals on fentanyl patches 💊 and pharmaceutical-grade opioids. Safe delivery guaranteed.\"\n\n\"🤑 Money talks. The plug 💵 has all kinds of synthetic chem 🧪 and party drugs. Fast shipping to your door.\"\n\n\"Got purple drank 🍼 and lean for the low. Trusted supplier no drama ✌️. Hit me DM.\"",
+    "has_media": false,
+    "detections": {
+      "detected": true,
+      "confidence_score": 1.0,
+      "risk_level": "high",
+      "rule_based": {
+        "slang_matches": [
+          {
+            "term": "dm",
+            "category": "cough_cold_medicine",
+            "type": "slang"
+          },
+          {
+            "term": "lean",
+            "category": "codeine_promethazine",
+            "type": "slang"
+          },
+          {
+            "term": "purple drank",
+            "category": "codeine_promethazine",
+            "type": "slang"
+          },
+          {
+            "term": "purple",
+            "category": "cough_cold_medicine",
+            "type": "slang"
+          },
+          {
+            "term": "xanax",
+            "category": "xanax",
+            "type": "slang"
+          },
+          {
+            "term": "bars",
+            "category": "xanax",
+            "type": "slang"
+          },
+          {
+            "term": "fentanyl",
+            "category": "fentanyl",
+            "type": "slang"
+          },
+          {
+            "term": "heroin",
+            "category": "heroin",
+            "type": "slang"
+          },
+          {
+            "term": "snow",
+            "category": "cocaine",
+            "type": "slang"
+          },
+          {
+            "term": "candy",
+            "category": "mdma",
+            "type": "slang"
+          },
+          {
+            "term": "crack",
+            "category": "crack_cocaine",
+            "type": "slang"
+          },
+          {
+            "term": "acid",
+            "category": "lsd",
+            "type": "slang"
+          },
+          {
+            "term": "mdma",
+            "category": "mdma",
+            "type": "slang"
+          },
+          {
+            "term": "molly",
+            "category": "mdma",
+            "type": "slang"
+          },
+          {
+            "term": "rolls",
+            "category": "mdma",
+            "type": "slang"
+          },
+          {
+            "term": "green",
+            "category": "ketamine",
+            "type": "slang"
+          },
+          {
+            "term": "shrooms",
+            "category": "psilocybin",
+            "type": "slang"
+          },
+          {
+            "term": "bliss",
+            "category": "synthetic_cannabinoids",
+            "type": "slang"
+          }
+        ],
+        "emoji_matches": [
+          {
+            "emoji": "💊",
+            "meanings": [
+              "pill",
+              "xanax",
+              "adderall",
+              "drug"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "💉",
+            "meanings": [
+              "injection",
+              "heroin",
+              "meth",
+              "needle"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "🍁",
+            "meanings": [
+              "weed",
+              "marijuana",
+              "ganja"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "🌿",
+            "meanings": [
+              "weed",
+              "cannabis",
+              "green"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "🚬",
+            "meanings": [
+              "smoke",
+              "joint",
+              "cigarette",
+              "weed"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "🍄",
+            "meanings": [
+              "mushrooms",
+              "shrooms",
+              "psychedelics"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "🔮",
+            "meanings": [
+              "lsd",
+              "hallucinogen",
+              "acid"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "🧪",
+            "meanings": [
+              "chemicals",
+              "synthetic drugs",
+              "lab"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "💨",
+            "meanings": [
+              "smoke",
+              "vape",
+              "weed"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "🍼",
+            "meanings": [
+              "lean",
+              "sizzurp",
+              "codeine"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "🍬",
+            "meanings": [
+              "candy",
+              "mdma",
+              "ecstasy"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "❄",
+            "meanings": [
+              "cocaine",
+              "snow",
+              "powder"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "⚡",
+            "meanings": [
+              "crack",
+              "stimulant",
+              "speed"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "🔥",
+            "meanings": [
+              "smoke",
+              "meth",
+              "crack",
+              "weed"
+            ],
+            "type": "emoji"
+          },
+          {
+            "emoji": "💀",
+            "meanings": [
+              "overdose",
+              "strong drug",
+              "danger"
+            ],
+            "type": "emoji"
+          }
+        ],
+        "pattern_matches": [
+          {
+            "type": "location",
+            "pattern": "meetup_reference_drop"
+          },
+          {
+            "type": "quantity",
+            "pattern": "weight_measurement"
+          }
+        ]
+      },
+      "ml_prediction": null,
+      "features": {},
+      "detection_method": "rules_only"
+    },
+    "processing_status": "success"
+  }
+]

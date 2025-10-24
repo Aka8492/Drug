@@ -1,0 +1,49 @@
+{
+  "timestamp": "2025-08-29T22:10:45.442419",
+  "summary": {
+    "total_messages_analyzed": 16,
+    "messages_with_detections": 14,
+    "detection_rate": "87.5%"
+  },
+  "risk_distribution": {
+    "high": 2,
+    "medium": 11,
+    "low": 1
+  },
+  "top_drug_categories": {
+    "xanax": 8,
+    "cough_cold_medicine": 5,
+    "mdma": 4,
+    "cocaine": 2,
+    "ketamine": 2,
+    "codeine_promethazine": 2,
+    "oxycodone": 1,
+    "dextromethorphan": 1,
+    "fentanyl": 1,
+    "heroin": 1
+  },
+  "emoji_usage": {
+    "💊": 2,
+    "💉": 1,
+    "🍁": 1,
+    "🌿": 1,
+    "🚬": 1,
+    "🍄": 1,
+    "🔮": 1,
+    "🧪": 1,
+    "💨": 1,
+    "🍼": 1
+  },
+  "high_risk_messages": [
+    {
+      "id": 5,
+      "confidence": 1.0,
+      "text_preview": "​​HOW TO CATCH BIG MULTIPLIERS IN LUCKY JET?  \n\nA working strategy that always stays relevant. Spend no more than 2–3 hours a day playing — that’s enough.  \n\nThe Strategy in a Nutshell:  \nAfter each l..."
+    },
+    {
+      "id": 3,
+      "confidence": 1.0,
+      "text_preview": "\"🔥 Got that fire💊, xanax bars & molly 🍬 ready for quick drop. Hit me up 📲 for plug info. No scams!\"\n\n\"💉 Fresh batch of 💀 heroin needles, pure and ready. DM if you want stealth shipping 📦✈️.\"\n\n\"🌿 1oz p..."
+    }
+  ]
+}

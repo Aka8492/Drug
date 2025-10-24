@@ -1,0 +1,49 @@
+2025-08-31 02:20:11,070 - INFO - Starting drug detection system - Command: scrape
+2025-08-31 02:20:11,094 - INFO - Connecting to 91.108.56.152:443/TcpFull...
+2025-08-31 02:20:11,178 - INFO - Connection to 91.108.56.152:443/TcpFull complete!
+2025-08-31 02:20:11,816 - INFO - Disconnecting from 91.108.56.152:443/TcpFull...
+2025-08-31 02:20:11,818 - INFO - Disconnection from 91.108.56.152:443/TcpFull complete!
+2025-08-31 02:25:23,219 - INFO - Starting drug detection system - Command: scrape
+2025-08-31 02:25:23,228 - INFO - Connecting to 91.108.56.152:443/TcpFull...
+2025-08-31 02:25:23,292 - INFO - Connection to 91.108.56.152:443/TcpFull complete!
+2025-08-31 02:25:26,343 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 02:25:27,912 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 02:25:28,788 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 02:25:29,412 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 02:25:30,106 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 02:25:30,670 - INFO - Disconnecting from 91.108.56.152:443/TcpFull...
+2025-08-31 02:25:30,670 - INFO - Disconnection from 91.108.56.152:443/TcpFull complete!
+2025-08-31 02:33:54,392 - INFO - Starting drug detection system - Command: train
+2025-08-31 02:41:03,361 - INFO - Starting drug detection system - Command: scrape
+2025-08-31 02:41:03,378 - INFO - Connecting to 91.108.56.152:443/TcpFull...
+2025-08-31 02:41:03,447 - INFO - Connection to 91.108.56.152:443/TcpFull complete!
+2025-08-31 02:41:06,295 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 02:41:07,032 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 02:41:08,016 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 02:41:08,685 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 02:41:09,474 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 02:41:10,060 - INFO - Disconnecting from 91.108.56.152:443/TcpFull...
+2025-08-31 02:41:10,060 - INFO - Disconnection from 91.108.56.152:443/TcpFull complete!
+2025-08-31 02:41:26,805 - INFO - Starting drug detection system - Command: train
+2025-08-31 02:43:18,263 - INFO - Starting drug detection system - Command: detect
+2025-08-31 02:44:59,178 - INFO - Starting drug detection system - Command: analyze
+2025-08-31 03:16:51,483 - INFO - Starting drug detection system - Command: scrape
+2025-08-31 03:16:51,503 - INFO - Connecting to 91.108.56.152:443/TcpFull...
+2025-08-31 03:16:51,570 - INFO - Connection to 91.108.56.152:443/TcpFull complete!
+2025-08-31 03:16:54,354 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 03:16:55,121 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 03:16:56,120 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 03:16:56,806 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 03:16:57,605 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-08-31 03:16:58,354 - INFO - Disconnecting from 91.108.56.152:443/TcpFull...
+2025-08-31 03:16:58,354 - INFO - Disconnection from 91.108.56.152:443/TcpFull complete!
+2025-08-31 04:03:25,047 - INFO - Starting drug detection system - Command: scrape
+2025-08-31 04:03:25,055 - INFO - Connecting to 91.108.56.152:443/TcpFull...
+2025-08-31 04:03:25,119 - INFO - Connection to 91.108.56.152:443/TcpFull complete!
+2025-08-31 04:03:28,797 - INFO - Disconnecting from 91.108.56.152:443/TcpFull...
+2025-08-31 04:03:28,797 - INFO - Disconnection from 91.108.56.152:443/TcpFull complete!
+2025-08-31 16:01:35,990 - INFO - Starting drug detection system - Command: scrape
+2025-08-31 16:01:36,019 - INFO - Connecting to 91.108.56.152:443/TcpFull...
+2025-08-31 16:01:36,105 - INFO - Connection to 91.108.56.152:443/TcpFull complete!
+2025-08-31 16:01:41,501 - INFO - Disconnecting from 91.108.56.152:443/TcpFull...
+2025-08-31 16:01:41,502 - INFO - Disconnection from 91.108.56.152:443/TcpFull complete!

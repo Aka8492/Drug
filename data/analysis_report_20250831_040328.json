@@ -1,0 +1,28 @@
+{
+  "timestamp": "2025-08-31T04:03:28.797352",
+  "summary": {
+    "total_messages_analyzed": 69,
+    "messages_with_detections": 5,
+    "detection_rate": "7.2%"
+  },
+  "risk_distribution": {
+    "high": 1,
+    "medium": 0,
+    "low": 4
+  },
+  "top_drug_categories": {
+    "heroin": 1,
+    "ketamine": 1
+  },
+  "emoji_usage": {
+    "🔥": 3,
+    "⚡": 1
+  },
+  "high_risk_messages": [
+    {
+      "id": 6498,
+      "confidence": 0.8,
+      "text_preview": "**August 2, 2025\n￼02:02:00\nPlant Kingdom 03 : Green and Brown Algae**"
+    }
+  ]
+}

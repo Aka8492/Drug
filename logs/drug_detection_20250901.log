@@ -1,0 +1,21 @@
+2025-09-01 20:30:10,626 - INFO - Starting drug detection system - Command: scrape
+2025-09-01 20:30:10,647 - INFO - Connecting to 91.108.56.152:443/TcpFull...
+2025-09-01 20:30:10,730 - INFO - Connection to 91.108.56.152:443/TcpFull complete!
+2025-09-01 20:30:13,792 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-09-01 20:30:15,430 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-09-01 20:30:16,848 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-09-01 20:30:17,543 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-09-01 20:30:18,518 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-09-01 20:30:19,251 - INFO - Disconnecting from 91.108.56.152:443/TcpFull...
+2025-09-01 20:30:19,251 - INFO - Disconnection from 91.108.56.152:443/TcpFull complete!
+2025-09-01 20:36:55,299 - INFO - Starting drug detection system - Command: scrape
+2025-09-01 20:36:55,304 - INFO - Connecting to 91.108.56.152:443/TcpFull...
+2025-09-01 20:36:55,374 - INFO - Connection to 91.108.56.152:443/TcpFull complete!
+2025-09-01 20:36:58,096 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-09-01 20:36:58,859 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-09-01 20:36:59,856 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-09-01 20:37:00,491 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-09-01 20:37:01,223 - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2025-09-01 20:37:01,810 - INFO - Disconnecting from 91.108.56.152:443/TcpFull...
+2025-09-01 20:37:01,811 - INFO - Disconnection from 91.108.56.152:443/TcpFull complete!
+2025-09-01 20:38:23,874 - INFO - Starting drug detection system - Command: train
